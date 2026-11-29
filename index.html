@@ -116,35 +116,34 @@
 
 
     .language-toggle {
-        display: flex;
+        display:flex;
+        margin-right: 10px;
         background: #145454;
-        padding: 8px;
-        z-index: 100;
-    }
+        padding: 3px;
+        }
 
     .language-button {
-   background: #FFF2EB;
-        color: #7A2E2E;
-        padding: 6px 12px;
-        margin: 2px;
+        background: rgba(255,255,255,0.3);
+        color: #ffffff;
+        border: 2px solid rgba(255,255,255,0.6);
+        padding: 10px;
+        margin: 0 3px;
+        border-radius: 10px;
         cursor: pointer;
-        font-family: 'Pretendard', sans-serif;
-        font-size: clamp(0.8rem, 2vw, 1rem);
-        border: 1px solid #7A2E2E;
-        border-radius: 8px;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        font-weight: 600;
     }
 
     .language-button:hover {
-  background: #FF9494;
-        color: white;
-        border: 1px solid #FF9494;
-      }
+   background: rgba(255,255,255,0.4);
+        transform: translateY(-2px);
+    }
 
     .language-button.active {
-       background: #FF9494;
-        color: white;
-        border: 1px solid #FF9494;
-      }
+       background: rgba(255,255,255,0.95);
+        color: #2c5f2d;
+        border-color: rgba(255,255,255,1);
+    }
 
 header {
   text-align: center;
