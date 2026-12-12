@@ -198,21 +198,31 @@ line-height: 1;
     min-height: 100vh;
 }
 
+.button-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: center;
+    }
+  
 .main-game-button {
     background: rgba(255,255,255,0.9);
-    color: #145454;
+    color: #154545;
     padding: 15px 25px;
     border: none;
     border-radius: 10px;
-    font-size: clamp(1.2rem, 3.6vw, 1.4rem); 
+    font-size: clamp(1.1rem, 3.3vw, 1.3rem);
     font-family: 'Pretendard', sans-serif;
     cursor: pointer;
     transition: all 0.3s ease;
     box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    min-width: 120px;
     text-align: center;
     flex: 1;
-}
+    max-width: none;
+    }
+
 .main-game-button:hover {
     background: #f0f8ff;
     transform: translateY(-3px);
@@ -242,6 +252,7 @@ line-height: 1;
 /* 게임 화면 스타일 */
 .game-container {
     width: 100%;
+    max-width: 750px;
     margin: 0 auto;
     padding: 10px;
     background: #145454;
@@ -312,17 +323,16 @@ line-height: 1;
     gap: 30px;
 }
 
-
-.player-section {
-    border: 6px solid;
-    border-radius: 15px;
-    padding: 20px;
-    margin-bottom: 30px;
-    width: calc(50% - 10px);  
-    flex-shrink: 0;           
-    flex-grow: 0;             
-    border-color: #87CEEB;
-}
+    .player-section {
+        width: calc(50% - 10px); 
+        flex-shrink: 0;          
+        flex-grow: 0;       
+        border: 6px solid;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 30px;
+        border-color: #87CEEB;
+    }
 .computer-section {
     width: calc(50% - 10px);  
     flex-shrink: 0;           /* 줄어들지 않음 */
@@ -372,12 +382,13 @@ line-height: 1;
     background: #f0f0f0;
     border-color: #ccc;
 }
+
 .expression-area {
     background: white;
     padding: 15px;
     border: 3px solid #add8e6;
     border-radius: 10px;
-    font-size: clamp(1.2rem, 3.6vw, 1.4rem);
+    font-size: 1.1rem;
     margin-bottom: 20px;
     min-height: 60px;
     display: flex;
@@ -396,11 +407,7 @@ line-height: 1;
     gap: 10px;
     justify-content: center;
     flex-wrap: wrap;
-    margin-bottom: 20px;
-    flex-direction: row;
-    align-items: center;
-    flex:1;
-    max-width:none;}
+    }
 
 .result-area {
     background: rgba(255,255,255,0.9);
@@ -430,6 +437,7 @@ line-height: 1;
     flex-direction: row;
     flex:1;}
 
+
 .finger-card {
     display: flex;
     flex-direction: column;
@@ -441,7 +449,7 @@ line-height: 1;
     border-radius: 12px;
     width: 60px;
     height:60px;
-    font-size: 25px;
+    font-size: 20px;
     cursor: pointer;
     transition: all 0.2s ease;
     flex: 1;
@@ -465,10 +473,9 @@ line-height: 1;
     padding: 12px 8px;
     width: 60px;
     height: 60px;
-    font-size: 25px;
+    font-size: 20px;
     text-align: center;
     flex: 1;
-    
 }
   footer {
 text-align: center;
@@ -493,13 +500,6 @@ margin-top: 30px;
         border-radius: 15px;
     }
 
-    .language-toggle {
-        top: 2%;
-        right: 2%;
-        padding: 6px;
-        z-index: 30;
-    }
-
     .button-container {
         flex-direction: row;
         align-items: center;
@@ -509,11 +509,6 @@ margin-top: 30px;
         flex: 1;
         max-width: none;
         min-width: 100px;
-    }
-
-    .cards-area {
-        grid-template-columns: repeat(auto-fit, minmax(45px, 1fr));
-        gap: 6px;
     }
 
     .action-buttons {
