@@ -268,7 +268,7 @@ font-size: clamp(1.6rem, 5vw, 2.6rem);
 .score-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 15px;
+    gap: 10px;
     margin-bottom: 20px;
 }
 
@@ -276,7 +276,7 @@ font-size: clamp(1.6rem, 5vw, 2.6rem);
     box-sizing: border-box;
     min-width: 0;
     text-align: center;
-    padding: 15px;
+    padding: 12px 6px;
     background: rgba(255,255,255,0.9);
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -285,7 +285,7 @@ font-size: clamp(1.6rem, 5vw, 2.6rem);
 
 .score-card h3 {
     margin: 0 0 6px;
-    font-size: clamp(1.1rem, 3.3vw, 1.3rem);
+    font-size: clamp(1rem, 3.3vw, 1.3rem);
     white-space: nowrap;
     text-align: center;
 }
@@ -540,28 +540,10 @@ margin-top: 30px;
     .bottom-buttons .main-game-button {
         flex: 1;
     }
-
 .score-grid {
-    display: flex;
-    justify-content: space-between;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 5px;
-    flex-wrap: nowrap; /* 줄바꿈 방지 */
-}
-
-.score-card {
-    flex: 1; /* 동일한 크기로 분할 */
-    max-width: 100px;
-    text-align: center;
-    background: rgba(255,255,255,0.9);
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-}
-.score-card.player {
-    border: 6px solid #87CEEB;
-}
-
-.score-card.computer {
-    border: 6px solid #FFB6C1;
+} 
 }
 @media (max-width: 480px) {  
 .toolbar h1 {
