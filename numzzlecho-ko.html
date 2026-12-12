@@ -271,8 +271,8 @@ body {
 
 .score-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
     margin-bottom: 20px;
 }
 
@@ -289,7 +289,7 @@ body {
 
 .score-card h3 {
     margin: 0 0 6px;
-    font-size: clamp(0.8rem, 3.2vw, 1.1rem);
+    font-size: clamp(1.1rem, 3.3vw, 1.3rem);
     white-space: nowrap;
     text-align: center;
 }
